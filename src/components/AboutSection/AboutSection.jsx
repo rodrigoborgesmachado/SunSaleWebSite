@@ -1,6 +1,6 @@
 import React from 'react';
 import styles from './AboutSection.module.css';
-import rodrigoImage from '/img/rodrigo-1.jpeg';
+import rodrigoImage from '/img/rodrigo-1.png';
 
 const cardsInfo = [
     {
