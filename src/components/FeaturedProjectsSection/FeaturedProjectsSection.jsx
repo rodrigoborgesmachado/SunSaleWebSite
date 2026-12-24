@@ -6,22 +6,43 @@ const projects = [
     nome: 'Questões Aqui',
     descricao:
       'Plataforma de exercícios para estudantes e professores, com recursos interativos e relatórios.',
-    imagem: '/img/questoesAqui.png',
+    imagem: '/img/projetos/questoes-aqui.jpg',
     link: 'https://www.questoesaqui.com/'
   },
   {
     nome: 'Tabuada Divertida',
     descricao:
       'Aplicativo educativo que torna o aprendizado da matemática mais lúdico e envolvente.',
-    imagem: '/img/tabuadaDivertida.png',
+    imagem: '/img/projetos/tabuada-divertida.jpg',
     link: 'https://www.tabuadadivertida.com/'
   },
   {
     nome: 'CrudForms',
     descricao:
       'Sistema para gestão de cadastros e processos internos, prático e personalizável.',
-    imagem: '/img/crudForms.png',
-    link: 'https://www.crudforms.com/'
+    imagem: '/img/projetos/crudforms.jpg',
+    link: 'https://crudforms.sunsalesystem.com.br/'
+  },
+  {
+    nome: 'Aprova',
+    descricao:
+      'Preparatórios para o Enem, o vestibular da UFU, o IFTM e a OAB, com provas anteriores e simulados.',
+    imagem: '/img/projetos/aprova.jpg',
+    link: 'https://aprova-enem.sunsalesystem.com.br/'
+  },
+  {
+    nome: 'Reconta',
+    descricao:
+      'Transforma a conversa do grupo do WhatsApp em estatísticas, rankings e uma retrospectiva para compartilhar.',
+    imagem: '/img/projetos/reconta.jpg',
+    link: 'https://reconta.sunsalesystem.com.br/'
+  },
+  {
+    nome: 'Sunsale Pedidos',
+    descricao:
+      'Página de pagamento com a sua marca, assinaturas, cupons e login de clientes para o seu site ou sistema.',
+    imagem: '/img/projetos/sunsale-pedidos.jpg',
+    link: 'https://pedidos.sunsalesystem.com.br/'
   }
 ];
 

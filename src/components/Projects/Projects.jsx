@@ -1,25 +1,30 @@
 import { useState, useEffect } from 'react';
 import styles from './Projects.module.css';
 
+const projetosFixos = ['Portal RH', 'Questões Aqui', 'Aprova', 'Sunsale Pedidos', 'Reconta', 'Tabuada Divertida'];
+
+const posicao = (item) => {
+    const index = projetosFixos.indexOf(item.titulo);
+    return index === -1 ? projetosFixos.length : index;
+};
+
 const CardsProjects = () => {
     const [items, setItems] = useState([]);
     const [loading, setLoading] = useState(true);
     const [page, setPage] = useState(1);
-    const [total, setTotal] = useState(0);
     const quantity = 6;
 
     useEffect(() => {
         const fetchItems = async () => {
             try {
                 setLoading(true);
-                const apiUrl = `https://apisunsale.azurewebsites.net/api/Postagem/pagged?page=${page}&quantity=${quantity}&tipoPostagem=Featured_Projects`;
+                const apiUrl = `https://apisunsale.azurewebsites.net/api/Postagem/pagged?page=1&quantity=200&tipoPostagem=Featured_Projects`;
                 const response = await fetch(apiUrl);
                 if (!response.ok) {
                     throw new Error(`Request failed: ${response.status}`);
                 }
                 const data = await response.json();
-                setItems(data.object || []);
-                setTotal(Number(data.total) || 0);
+                setItems([...(data.object || [])].sort((a, b) => posicao(a) - posicao(b)));
             } catch {
                 console.error('Erro ao buscar os itens.');
             } finally {
@@ -27,9 +32,10 @@ const CardsProjects = () => {
             }
         };
         fetchItems();
-    }, [page, quantity]);
+    }, []);
 
-    const totalPages = Math.max(1, Math.ceil(total / quantity));
+    const totalPages = Math.max(1, Math.ceil(items.length / quantity));
+    const visibleItems = items.slice((page - 1) * quantity, page * quantity);
 
     return (
         <section className={styles['projects-page-section']}>
@@ -43,7 +49,7 @@ const CardsProjects = () => {
                 </div>
             ) : (
                 <ul className={styles['projects-grid']}>
-                    {items.map((item) => (
+                    {visibleItems.map((item) => (
                         <li key={item.id} className={styles['projects-card']}>
                             <img src={item.capa} alt={item.titulo} className={styles['projects-image']} />
                             <h2 className={styles['projects-title']}>{item.titulo}</h2>
