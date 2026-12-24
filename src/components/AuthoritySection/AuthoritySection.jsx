@@ -4,7 +4,7 @@ import styles from './AuthoritySection.module.css';
 const authorityData = [
     {
         icone: '/img/AuthoritySection_1_calendario.svg',
-        valor: '+8',
+        valor: '+11',
         texto: 'Anos no mercado'
     },
     {
