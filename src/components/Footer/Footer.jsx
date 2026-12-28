@@ -1,12 +1,17 @@
 import React from 'react';
 import styles from './Footer.module.css';
-import { WHATSAPP_LINK } from '../../config/constants';
+import { CONTACT_EMAIL, WHATSAPP_LINK } from '../../config/constants';
 
 const contacts = [
   {
     nome: 'WhatsApp',
     icone: '/img/Foother_1_Whatsapp.svg',
     link: WHATSAPP_LINK
+  },
+  {
+    nome: 'E-mail',
+    icone: '/img/Foother_2_Email.svg',
+    link: `mailto:${CONTACT_EMAIL}`
   },
   {
     nome: 'LinkedIn',
@@ -75,10 +80,11 @@ const Footer = () => {
           <li><a href="/#servicos">Serviços</a></li>
           <li><a href="/#autoridade">Autoridade</a></li>
           <li><a href="/#projetos">Projetos</a></li>
-          <li><a href="/#contato">Contato</a></li>
+          <li><a href="/contato">Contato</a></li>
+          <li><a href="/privacidade">Política de Privacidade</a></li>
         </ul>
 
-        <p>SunSale System © 2025 — Todos os direitos reservados.</p>
+        <p>SunSale System © 2026 — Todos os direitos reservados.</p>
       </div>
     </footer>
   );

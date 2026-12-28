@@ -8,4 +8,44 @@
     <loc>https://www.sunsalesystem.com.br/projetos</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/questoes-aqui</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/aprova</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/data-spark</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/tabuada-divertida</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/reconta</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/sunsale-pedidos</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/crudforms</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/projetos/portal-rh</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/contato</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.sunsalesystem.com.br/privacidade</loc>
+    <priority>0.3</priority>
+  </url>
 </urlset>
